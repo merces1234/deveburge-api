@@ -1,0 +1,8 @@
+{
+    "semi": true,
+    "sigleQuote": true,
+    "tabWidth": 2,
+    "trailingComma": "all",
+    "paintWidth": 80,
+    "arrowParens": "always"
+}
